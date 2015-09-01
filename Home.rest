@@ -24,10 +24,12 @@ On peut melanger des types dans une liste python:
     >>> melange = ["hello", 4, 8, [23, 12]]
 
 Taille de la liste:
+
     >>> len(x_list)
     4
 
 Autres operations possibles:
+
     >>> x_list.append(11)
     >>> x_list
     [2, 3, 5, 7, 11]
@@ -41,6 +43,7 @@ Autres operations possibles:
     [-1, "coco", 5, 7, 11]
 
 Concatenation:
+
     >>> z = [40,"hello",-3.3] + x_liste + [] + ["bonjour ordinateur"] + [[0],4]]
     >>> z
     [40,"hello",-3.3,-1, "coco", 5, 7, 11,"bonjour ordinateur",[0],4]
