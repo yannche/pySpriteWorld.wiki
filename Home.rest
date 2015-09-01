@@ -18,6 +18,8 @@ Listes et boucles
 Une ``liste`` peut etre construite comme ceci:
 
     >>> x_list = [2, 3, 5, 7]
+    >>> print( x_list )
+    [2,3,5,7]
 
 On peut melanger des types dans une liste python:
 
