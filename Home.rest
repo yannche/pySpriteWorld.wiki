@@ -19,8 +19,8 @@ Voici un exemple de programme Python::
 
     L = ["jean","jo","jim","jacquo"]
     
-    for n in L:
-        print( "bonjour monsieur "+n )
+    for x in L:
+        print( "bonjour monsieur "+x )
         print( "comment allez vous ? )
         print()
 Si ce programme est dans le fichier test.py, alors la commande python test.py affiche ceci a l'ecran::
