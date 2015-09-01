@@ -20,29 +20,25 @@ Voici un exemple de programme Python::
     L = ["jean","jo","jim","jacquo"]      # ici je cree une liste de prenoms
     
     for x in L:
-        print( "bonjour monsieur "+x )    # bloc de trois instructions print
-        print( "comment allez vous ? )
-        print()
+        print( "bonjour " )               # bloc de deux instructions print
+        print( x )
+    
     print( "fin ;-)" )
 
 On remarque qu'apres le caractere ``#`` on peut ecrire n'importe quel commentaire
 L'instruction ``for x in L:`` sert a repeter un bloc d'instruction.
-Toutes les instructions dans le bloc sont indentees par un tabulation (ou 4 espaces)
+Un bloc doit obligatoirement etre indente par une tabulation (ou 4 espaces), sinon Python ne le comprend pas.
 
 Si ce programme est dans le fichier test.py, alors la commande python test.py affiche ceci a l'ecran::
 
-    bonjour monsieur jean
-    comment allez vous ?
-
-    bonjour monsieur jo
-    comment allez vous ?
-
-    bonjour monsieur jim
-    comment allez vous ?
-
-    bonjour monsieur jacquo
-    comment allez vous ?
-    
+    bonjour
+    jean
+    bonjour
+    jo
+    bonjour
+    jim
+    bonjour
+    jacquo
     fin ;-)
 
 Listes et boucles
