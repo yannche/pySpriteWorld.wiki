@@ -8,10 +8,10 @@ Disclaimer:
 cette doc provient principalement de ceci:
 https://github.com/simple-dmrg/simple-dmrg/blob/master/docs/python-cheatsheet.rst
 
-pour completer cette doc, voir les "cheat sheets" https://www.google.fr/search?q=python+cheatsheet
-
-voir aussi ceci:
-http://python-prepa.github.io/
+Voir aussi ceci:
+* https://www.google.fr/search?q=python+cheatsheet
+* http://python-prepa.github.io/
+* http://www.idiotinside.com/static/uploads/2015/04/python.png
 
 Basics
 ------
