@@ -21,7 +21,7 @@ Voici un exemple de programme Python::
     
     for x in L:
         print( "bonjour " )               # bloc de deux instructions print
-        print( x )
+        print( x )                        # chaque print est précédé de 4 espaces
     
     print( "fin ;-)" )
 
