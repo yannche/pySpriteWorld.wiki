@@ -18,6 +18,7 @@ Vous pouvez aussi ecrire un programme python dans un fichier (par exemple test.p
 Voici un exemple de programme Python::
 
     L = ["jean","jo","jim","jacquo"]
+    
     for n in L:
         print( "bonjour monsieur "+n )
         print( "comment allez vous ? )
