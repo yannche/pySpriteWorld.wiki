@@ -19,14 +19,23 @@ Voici un exemple de programme Python::
 
     L = ["jean","jo","jim","jacquo"]
     for n in L:
-    ... print( "bonjour monsieur "+n )
-
+        print( "bonjour monsieur "+n )
+        print( "comment allez vous ? )
+        print()
 Si ce programme est dans le fichier test.py, alors la commande python test.py affiche ceci a l'ecran::
 
     bonjour monsieur jean
+    comment allez vous ?
+
     bonjour monsieur jo
+    comment allez vous ?
+
     bonjour monsieur jim
+    comment allez vous ?
+
     bonjour monsieur jacquo
+    comment allez vous ?
+
 
 Listes et boucles
 -----------------
