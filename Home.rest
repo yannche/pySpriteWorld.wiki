@@ -20,7 +20,7 @@ Voici un exemple de programme Python::
     L = ["jean","jo","jim","jacquo"]      # ici je cree une liste avec quelques prenoms
     
     for x in L:
-        print( "bonjour monsieur "+x )
+        print( "bonjour monsieur "+x )    # Ces trois lignes sont un bloc qui sera execute plusieurs fois 
         print( "comment allez vous ? )
         print()
     print( "fin ;-)" )
