@@ -17,6 +17,8 @@ Vous pouvez aussi ecrire un programme python dans un fichier (par exemple test.p
 
 Voici un exemple de programme Python::
 
+.. highlight:: python
+
     L = ["jean","jo","jim","jacquo"]      # ici je cree une liste avec quelques prenoms
     
     for x in L:
