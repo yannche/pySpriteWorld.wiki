@@ -1,6 +1,17 @@
 =================
-Python cheatsheet
+Python for L1s
 =================
+
+Disclaimer:
+----------
+
+cette doc provient principalement de ceci:
+https://github.com/simple-dmrg/simple-dmrg/blob/master/docs/python-cheatsheet.rst
+
+pour completer cette doc, googeler "python cheatsheet"
+
+voir aussi ceci:
+http://python-prepa.github.io/
 
 Basics
 ------
