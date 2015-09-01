@@ -56,12 +56,14 @@ Une ``liste`` peut etre construite comme ceci:
 
 On peut melanger des types dans une liste python:
 
-    >>> melange = ["hello", 4, 8, [23, 12]]
+    >>> melange = ["hello", 4, 8, [23, 12,155], []]
 
 Taille de la liste:
 
-    >>> len(x_list)
+    >>> print( len(x_list) )
     4
+    >>> print( len(melange) )
+    5
 
 Autres operations possibles:
 
