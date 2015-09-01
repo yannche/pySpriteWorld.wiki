@@ -2,48 +2,32 @@
 Python cheatsheet
 =================
 
-[designed specifically for understanding and modifying simple-dmrg]
-
-For a programmer, the standard, online `Python tutorial
-<http://docs.python.org/3/tutorial/>`_ is quite nice.  Below, we try
-to mention a few things so that you can get acquainted with the
-``simple-dmrg`` code as quickly as possible.
-
-Python includes a few powerful internal data structures (lists,
-tuples, and dictionaries), and we use ``numpy`` (numeric python) and
-``scipy`` (additional "scientific" python routines) for linear
-algebra.
-
 Basics
 ------
 
-Unlike many languages where blocks are denoted by braces or special
-``end`` statements, blocks in python are denoted by indentation level.
-Thus indentation and whitespace are significant in a python program.
-
-It is possible to execute python directly from the commandline::
+Pour lancer Python, taper::
 
     $ python
 
-This will bring you into python's real-eval-print loop (REPL).  From
-here, you can experiment with various commands and expressions.  The
-examples below are taken from the REPL, and include the prompts
+The examples below are taken from the REPL, and include the prompts
 ("``>>>``" and "``...``") one would see there.
 
-Lists, tuples, and loops
-------------------------
+Listes et boucles
+-----------------
 
-The basic sequence data types in python are lists and tuples.
-
-A ``list`` can be constructed literally::
+Une ``liste`` peut etre construite comme ceci:
 
     >>> x_list = [2, 3, 5, 7]
 
-and a number of operations can be performed on it::
+On peut melanger des types dans une liste python:
 
+    >>> melange = ["hello", 4, 8, [23, 12]]
+
+Taille de la liste:
     >>> len(x_list)
     4
 
+Autres operations possibles:
     >>> x_list.append(11)
     >>> x_list
     [2, 3, 5, 7, 11]
@@ -51,34 +35,48 @@ and a number of operations can be performed on it::
     >>> x_list[0]
     2
 
-    >>> x_list[0] = 0
+    >>> x_list[0] = -1
+    >>> x_list[1] = "coco"
     >>> x_list
-    [0, 3, 5, 7, 11]
+    [-1, "coco", 5, 7, 11]
 
-Note, in particular, that python uses indices counting from zero, like C (but unlike Fortran and Matlab).
+    concatenation:
+    >>> z = [40,"hello",-3.3] + x_liste + [] + ["bonjour ordinateur"] + [[0],4]]
+    >>> z
+    [40,"hello",-3.3,-1, "coco", 5, 7, 11,"bonjour ordinateur",[0],4]
 
-A ``tuple`` in python acts very similarly to a list, but once it is constructed it cannot be modified.  It is constructed using parentheses instead of brackets::
-
-    >>> x_tuple = (2, 3, 5, 7)
-
-Lists and tuples can contain any data type, and the data type of the elements need not be consistent::
-
-    >>> x = ["hello", 4, 8, (23, 12)]
-
-It is also possible to get a subset of a list (e.g. the first three
-elements) by using Python's `slice notation
-<http://stackoverflow.com/questions/509211/pythons-slice-notation>`_::
+Extraction d'une sous-partie de la liste:
 
     >>> x = [2, 3, 5, 7, 11]
     >>> x[:3]
     [2, 3, 5]
+    >>> x[1:5]
+    [3, 5, 7,11]
+    >>> len(x[1:5])
+    4
 
-Looping over lists and tuples
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    >>> range(10)
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
-Looping over a ``list`` or ``tuple`` is quite straightforward::
+Boucles sur une liste
+~~~~~~~~~~~~~~~~~~~~~
+
+    >>> for i in range(5):
+    ...     print(i)
+    0
+    1
+    2
+    3
+    4
 
     >>> x_list = [5, 7, 9, 11]
+    >>> for i in range(4):
+    ...     print( x_list[i] )
+    5
+    7
+    9
+    11
+
     >>> for x in x_list:
     ...     print(x)
     ... 
@@ -87,8 +85,7 @@ Looping over a ``list`` or ``tuple`` is quite straightforward::
     9
     11
 
-If you wish to have the corresponding indices for each element of the
-list, the ``enumerate()`` function will provide this::
+Pour disposer de l'indice et de l'element de la liste en meme temps:
 
     >>> x_list = [5, 7, 9, 11]
     >>> for i, x in enumerate(x_list):
@@ -99,19 +96,7 @@ list, the ``enumerate()`` function will provide this::
     2 9
     3 11
 
-If you have two (or more) parallel arrays with the same number of
-elements and you want to loop over each of them at once, use the
-``zip()`` function::
 
-    >>> x_list = [2, 3, 5, 7]
-    >>> y_list = [12, 13, 14, 15]
-    >>> for x, y in zip(x_list, y_list):
-    ...     print(x, y)
-    ... 
-    2 12
-    3 13
-    5 14
-    7 15
 
 There is a syntactic shortcut for transforming a list into a new one,
 known as a `list comprehension <http://docs.python.org/3/tutorial/datastructures.html#list-comprehensions>`_::
