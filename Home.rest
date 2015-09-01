@@ -7,10 +7,26 @@ Basics
 
 Pour lancer Python, taper::
 
-    $ python
+    python
 
-The examples below are taken from the REPL, and include the prompts
-("``>>>``" and "``...``") one would see there.
+Vous pouvez ensuite taper directement les commandes suivantes et verifier ce que Python vous repondra.
+
+Vous pouvez aussi ecrire un programme python dans un fichier (par exemple test.py) et le lancer avec::
+
+    python test.py
+
+Voici un exemple de programme Python::
+
+    L = ["jean","jo","jim","jacquo"]
+    for n in L:
+    ... print( "bonjour monsieur "+n )
+
+Si ce programme est dans le fichier test.py, alors la commande python test.py affiche ceci a l'ecran::
+
+    bonjour monsieur jean
+    bonjour monsieur jo
+    bonjour monsieur jim
+    bonjour monsieur jacquo
 
 Listes et boucles
 -----------------
@@ -19,7 +35,7 @@ Une ``liste`` peut etre construite comme ceci:
 
     >>> x_list = [2, 3, 5, 7]
     >>> print( x_list )
-    [2,3,5,7]
+    [2, 3, 5, 7]
 
 On peut melanger des types dans une liste python:
 
