@@ -17,7 +17,7 @@ Vous pouvez aussi ecrire un programme python dans un fichier (par exemple test.p
 
 Voici un exemple de programme Python::
 
-    L = ["jean","jo","jim","jacquo"]      # ici je cree une liste avec quelques prenoms
+    L = ["jean","jo","jim","jacquo"]      # ici je cree une liste de prenoms
     
     for x in L:
         print( "bonjour monsieur "+x )    # bloc de trois instructions print
